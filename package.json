@@ -1,0 +1,19 @@
+{
+  "name": "goit_js_hw12",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "parcel src/index.html"
+  },
+  "author": "Bodya <bohdansalo31@gmail.com>",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "parcel": "^2.15.4"
+  },
+  "dependencies": {
+    "@pnotify/core": "^5.2.0",
+    "chart.js": "^4.5.0"
+  }
+}

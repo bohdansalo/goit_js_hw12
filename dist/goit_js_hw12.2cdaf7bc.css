@@ -1,0 +1,24 @@
+body {
+  text-align: center;
+  margin-top: 50px;
+  font-size: 30px;
+}
+
+.key {
+  margin: 20px 0;
+  font-size: 20px;
+}
+
+button {
+  cursor: pointer;
+  border-radius: 5px;
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 30px;
+
+  &:hover {
+    background-color: #7fffd4;
+    transition: all .9s;
+  }
+}
+/*# sourceMappingURL=goit_js_hw12.2cdaf7bc.css.map */
